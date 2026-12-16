@@ -1,0 +1,14 @@
+# Identifiants et configuration locale Antigravity / MCP
+mcp_config.json
+.env
+.env.*
+*client_secret*.json
+*credentials*.json
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives de rendu
+*.zip
