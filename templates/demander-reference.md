@@ -1,8 +1,5 @@
-<!-- TODO (Étape 2 - Fiche 13) : Rédigez ce modèle en gardant la variable {{renseignement}}.
-Consignes : saluez le client (« Bonjour, »), vouvoyez-le, demandez-lui une seule information ({{renseignement}} = « le numéro de votre commande »), restez discret (aucun prix ni autre commande), et signez « Le service client ». -->
-
 Bonjour,
 
-{{renseignement}}
+Pourriez-vous nous communiquer {{renseignement}} afin que nous puissions traiter votre demande ?
 
 Le service client
